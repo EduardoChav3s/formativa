@@ -1,0 +1,25 @@
+body{
+    background-color: #ffffff;
+}
+h1{
+    background-color: #A1C1BE;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h1{
+    text-align: center;
+    border-color: rgb(248, 248, 248);
+    border-style: double;
+    border-inline-start: #A1C1BE;
+}
+nav a{
+    letter-spacing: 0.06cap;
+    text-decoration: none ;
+    border-width: 0.2cap;
+    border-style: outset;
+}
+section.Noticias {
+    border-style: ridge
+}
+.Contato{
+    text-align: center;
+}
